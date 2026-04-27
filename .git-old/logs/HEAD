@@ -1,0 +1,30 @@
+0000000000000000000000000000000000000000 65306022058324fc56fd264a3dd055fca92e74e8 Stefane Fermigier <sf@abilian.com> 1777209484 +0200	commit (initial): feat: initial release of flask-coverage extension
+65306022058324fc56fd264a3dd055fca92e74e8 a65d54112d36d2835a4b65a8028b70b13df4f744 Stefane Fermigier <sf@abilian.com> 1777209692 +0200	commit: feat: add FLASK_COVERAGE_DISABLED kill switch; align CI matrix
+a65d54112d36d2835a4b65a8028b70b13df4f744 ac4b8584e78b658fc103f720da1743843ba3a0d6 Stefane Fermigier <sf@abilian.com> 1777210201 +0200	commit: feat: /files, /html, MIT license, demo app
+ac4b8584e78b658fc103f720da1743843ba3a0d6 e6f6cc63203fd118d09f8bb41e7e9581449ed39e Stefane Fermigier <sf@abilian.com> 1777210661 +0200	commit: docs: rewrite root README and add examples/README
+e6f6cc63203fd118d09f8bb41e7e9581449ed39e a55033e397fc7e641fc14544aa6924ea83f08aa4 Stefane Fermigier <sf@abilian.com> 1777212818 +0200	commit: fix(examples): split demo into bootstrap + app to make coverage measurable
+a55033e397fc7e641fc14544aa6924ea83f08aa4 bbb054d048f16cb3cf7d2fde8adefee8b406846e Stefane Fermigier <sf@abilian.com> 1777223513 +0200	commit: feat(snapshots): replace flush-stats with real timestamped snapshots
+bbb054d048f16cb3cf7d2fde8adefee8b406846e 86e90a09517dc3eaf798d763f584960c95d0689b Stefane Fermigier <sf@abilian.com> 1777223845 +0200	commit: feat(autosave): per-worker background thread to keep on-disk data fresh
+86e90a09517dc3eaf798d763f584960c95d0689b 52232c32fec5aa6776c7ae3dc7efc2b9aa27a8fa Stefane Fermigier <sf@abilian.com> 1777224747 +0200	commit: feat(cache): file-based report cache with explicit refresh
+52232c32fec5aa6776c7ae3dc7efc2b9aa27a8fa eab7ad0a4b4178afb5ec4030084fa0e5c1f3a227 Stefane Fermigier <sf@abilian.com> 1777274905 +0200	commit: chore: prep release
+eab7ad0a4b4178afb5ec4030084fa0e5c1f3a227 eab7ad0a4b4178afb5ec4030084fa0e5c1f3a227 Stefane Fermigier <sf@abilian.com> 1777275143 +0200	reset: moving to HEAD
+eab7ad0a4b4178afb5ec4030084fa0e5c1f3a227 65306022058324fc56fd264a3dd055fca92e74e8 Stefane Fermigier <sf@abilian.com> 1777275143 +0200	rebase (start): checkout 65306022058324fc56fd264a3dd055fca92e74e8
+65306022058324fc56fd264a3dd055fca92e74e8 4c2d6b1f635e46f4d64267dd93bc200d06aaf7ba Stefane Fermigier <sf@abilian.com> 1777275143 +0200	rebase (reword): feat: add FLASK_COVERAGE_DISABLED kill switch; align CI matrix
+4c2d6b1f635e46f4d64267dd93bc200d06aaf7ba c8df443c2ecee3693c2b9f8058f8dd1bc53387cb Stefane Fermigier <sf@abilian.com> 1777275148 +0200	rebase (reword): feat: add FLASK_COVERAGE_DISABLED kill switch; align CI matrix
+c8df443c2ecee3693c2b9f8058f8dd1bc53387cb 77a052f230a69dd4b8feaa644214d9ab9c5789b6 Stefane Fermigier <sf@abilian.com> 1777275149 +0200	rebase (reword): feat: /files, /html, MIT license, demo app
+77a052f230a69dd4b8feaa644214d9ab9c5789b6 48d70d21b4f3f710b49e4f06299230a2daf3e5ab Stefane Fermigier <sf@abilian.com> 1777275149 +0200	rebase (reword): feat: /files, /html, MIT license, demo app
+48d70d21b4f3f710b49e4f06299230a2daf3e5ab b3769aa559085a1bc337a58f1aa0bb96f6b29322 Stefane Fermigier <sf@abilian.com> 1777275149 +0200	rebase (reword): docs: rewrite root README and add examples/README
+b3769aa559085a1bc337a58f1aa0bb96f6b29322 9b62ef8452aa0d69b33f2bc3b2af7e39bdf74410 Stefane Fermigier <sf@abilian.com> 1777275149 +0200	rebase (reword): docs: rewrite root README and add examples/README
+9b62ef8452aa0d69b33f2bc3b2af7e39bdf74410 53accbfe93bacafc4c336c4aa43a7a4fc36bbcc8 Stefane Fermigier <sf@abilian.com> 1777275149 +0200	rebase (reword): fix(examples): split demo into bootstrap + app to make coverage measurable
+53accbfe93bacafc4c336c4aa43a7a4fc36bbcc8 991420c6f94bb9c6d7885871c481adfa68c96485 Stefane Fermigier <sf@abilian.com> 1777275150 +0200	rebase (reword): fix(examples): split demo into bootstrap + app to make coverage measurable
+991420c6f94bb9c6d7885871c481adfa68c96485 46afbe0db5addd544e55f9c82bff72ed349baeff Stefane Fermigier <sf@abilian.com> 1777275150 +0200	rebase (reword): feat(snapshots): replace flush-stats with real timestamped snapshots
+46afbe0db5addd544e55f9c82bff72ed349baeff 134f0a104ef94b6c31eafe48ffccc91545066ed8 Stefane Fermigier <sf@abilian.com> 1777275150 +0200	rebase (reword): feat(snapshots): replace flush-stats with real timestamped snapshots
+134f0a104ef94b6c31eafe48ffccc91545066ed8 192a5869707f123dd471ae9786b9c70224509792 Stefane Fermigier <sf@abilian.com> 1777275150 +0200	rebase (reword): feat(autosave): per-worker background thread to keep on-disk data fresh
+192a5869707f123dd471ae9786b9c70224509792 13ade16c36e8649eb5a0660b4993c53f90b8c82f Stefane Fermigier <sf@abilian.com> 1777275150 +0200	rebase (reword): feat(autosave): per-worker background thread to keep on-disk data fresh
+13ade16c36e8649eb5a0660b4993c53f90b8c82f 8789887b85b3064550f6fad139dd018efceaff1d Stefane Fermigier <sf@abilian.com> 1777275151 +0200	rebase (reword): feat(cache): file-based report cache with explicit refresh
+8789887b85b3064550f6fad139dd018efceaff1d 22bfe2830b696cfce4603c6711eb57c7c6d80958 Stefane Fermigier <sf@abilian.com> 1777275151 +0200	rebase (reword): feat(cache): file-based report cache with explicit refresh
+22bfe2830b696cfce4603c6711eb57c7c6d80958 ba934fde55cb7bd57984d1b616a1c582e3057562 Stefane Fermigier <sf@abilian.com> 1777275151 +0200	rebase (reword): chore: prep release
+ba934fde55cb7bd57984d1b616a1c582e3057562 c8b9285b43a70dfea031b0b46f8871cd9df22b18 Stefane Fermigier <sf@abilian.com> 1777275151 +0200	rebase (reword): chore: prep release
+c8b9285b43a70dfea031b0b46f8871cd9df22b18 c8b9285b43a70dfea031b0b46f8871cd9df22b18 Stefane Fermigier <sf@abilian.com> 1777275151 +0200	rebase (finish): returning to refs/heads/main
+c8b9285b43a70dfea031b0b46f8871cd9df22b18 c8b9285b43a70dfea031b0b46f8871cd9df22b18 Stefane Fermigier <sf@abilian.com> 1777275151 +0200	rebase: [eab7ad0a4b4178afb5ec4030084fa0e5c1f3a227]
+c8b9285b43a70dfea031b0b46f8871cd9df22b18 3582150d92b61df98b0410e693975065b1bd14a6 Stefane Fermigier <sf@abilian.com> 1777276175 +0200	commit: refact: ruff fixes

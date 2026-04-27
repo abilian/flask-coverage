@@ -1,0 +1,16 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+	precomposeunicode = true
+[remote "sourcehut"]
+	url = git@git.sr.ht:~sfermigier/flask-coverage
+	fetch = +refs/heads/*:refs/remotes/sourcehut/*
+[branch "main"]
+	remote = sourcehut
+	merge = refs/heads/main
+[remote "github"]
+	url = git@github.com:abilian/flask-coverage.git
+	fetch = +refs/heads/*:refs/remotes/github/*

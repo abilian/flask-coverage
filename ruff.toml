@@ -1,0 +1,57 @@
+target-version = "py310"
+preview = true
+
+lint.select = [
+    "ALL",
+]
+
+include = [
+    "pyproject.toml",
+    "src/**/*.py",
+    "tests/**/*.py",
+    "examples/**/*.py",
+]
+
+lint.extend-ignore = [
+    # Later (or never)
+    "CPY", # Copyright
+    "A",
+    "ERA",
+    "FBT",
+    "D",
+    "DOC",
+
+    # False positive
+    "COM812", # ...
+
+    # Fix later (or not)
+]
+
+[lint.extend-per-file-ignores]
+"examples/**/*.py" = [
+    "INP001", # not a package
+    "D",
+    "ANN",
+]
+"tests/**/*.py" = [
+    "BLE001", #  blind-except
+    "D",
+    "DOC",
+    "ANN",
+    "PLR2004",
+    "INP001",
+    "PLC0415", # runtime imports for optional dependencies
+    "E501", # line too long in test assertions
+    "N802", # naming
+    "N806", # uppercase variables (mock-patched class names)
+    "S101", # asserts
+    "S105", # hardcoded password strings (test fixtures)
+    "S106", # hardcoded password kwarg
+    "S108", # /tmp paths
+    "SLF001", # private member access in tests
+]
+
+[lint.isort]
+combine-as-imports = true
+required-imports = ["from __future__ import annotations"]
+known-first-party = ["flask-coverage"]

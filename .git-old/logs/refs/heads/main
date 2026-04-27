@@ -1,0 +1,11 @@
+0000000000000000000000000000000000000000 65306022058324fc56fd264a3dd055fca92e74e8 Stefane Fermigier <sf@abilian.com> 1777209484 +0200	commit (initial): feat: initial release of flask-coverage extension
+65306022058324fc56fd264a3dd055fca92e74e8 a65d54112d36d2835a4b65a8028b70b13df4f744 Stefane Fermigier <sf@abilian.com> 1777209692 +0200	commit: feat: add FLASK_COVERAGE_DISABLED kill switch; align CI matrix
+a65d54112d36d2835a4b65a8028b70b13df4f744 ac4b8584e78b658fc103f720da1743843ba3a0d6 Stefane Fermigier <sf@abilian.com> 1777210201 +0200	commit: feat: /files, /html, MIT license, demo app
+ac4b8584e78b658fc103f720da1743843ba3a0d6 e6f6cc63203fd118d09f8bb41e7e9581449ed39e Stefane Fermigier <sf@abilian.com> 1777210661 +0200	commit: docs: rewrite root README and add examples/README
+e6f6cc63203fd118d09f8bb41e7e9581449ed39e a55033e397fc7e641fc14544aa6924ea83f08aa4 Stefane Fermigier <sf@abilian.com> 1777212818 +0200	commit: fix(examples): split demo into bootstrap + app to make coverage measurable
+a55033e397fc7e641fc14544aa6924ea83f08aa4 bbb054d048f16cb3cf7d2fde8adefee8b406846e Stefane Fermigier <sf@abilian.com> 1777223513 +0200	commit: feat(snapshots): replace flush-stats with real timestamped snapshots
+bbb054d048f16cb3cf7d2fde8adefee8b406846e 86e90a09517dc3eaf798d763f584960c95d0689b Stefane Fermigier <sf@abilian.com> 1777223845 +0200	commit: feat(autosave): per-worker background thread to keep on-disk data fresh
+86e90a09517dc3eaf798d763f584960c95d0689b 52232c32fec5aa6776c7ae3dc7efc2b9aa27a8fa Stefane Fermigier <sf@abilian.com> 1777224747 +0200	commit: feat(cache): file-based report cache with explicit refresh
+52232c32fec5aa6776c7ae3dc7efc2b9aa27a8fa eab7ad0a4b4178afb5ec4030084fa0e5c1f3a227 Stefane Fermigier <sf@abilian.com> 1777274905 +0200	commit: chore: prep release
+eab7ad0a4b4178afb5ec4030084fa0e5c1f3a227 c8b9285b43a70dfea031b0b46f8871cd9df22b18 Stefane Fermigier <sf@abilian.com> 1777275151 +0200	rebase (finish): refs/heads/main onto 65306022058324fc56fd264a3dd055fca92e74e8
+c8b9285b43a70dfea031b0b46f8871cd9df22b18 3582150d92b61df98b0410e693975065b1bd14a6 Stefane Fermigier <sf@abilian.com> 1777276175 +0200	commit: refact: ruff fixes

@@ -1,0 +1,42 @@
+# Copyright (c) 2024, Abilian SAS
+#
+# SPDX-License-Identifier: BSD-3-Clause
+
+image: ubuntu/24.04
+
+secrets:
+  - b88a4c2c-944c-42a6-9fbb-7483049c458a
+
+
+packages:
+  # Build tools
+  - software-properties-common
+  - build-essential
+  # Python is 3.12
+  - python3-dev
+  - python3-pip
+  # Extra
+  - nodejs
+
+tasks:
+  - setup: |
+      echo "Building on Ubuntu 2404"
+      sudo pip install --break-system-packages -U uv nox
+      cd flask-coverage
+      uv sync
+
+  - test: |
+      cd flask-coverage
+      uv run pytest -q --tb=short
+  - lint: |
+      cd flask-coverage
+      uv run ruff check
+      # uv run ty check src
+  - nox: |
+      cd flask-coverage
+      uvx nox
+
+triggers:
+  - action: email
+    condition: failure
+    to: builds@fermigier.com

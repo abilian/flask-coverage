@@ -1,0 +1,8 @@
+Name                              Stmts   Miss  Cover
+-----------------------------------------------------
+examples/demo_app.py                 18      4    78%
+src/flask_coverage/auth.py           40     36    10%
+src/flask_coverage/blueprint.py     100     48    52%
+src/flask_coverage/extension.py     334    228    32%
+-----------------------------------------------------
+TOTAL                               492    316    36%

@@ -1,0 +1,30 @@
+[
+  {
+    "file": "/Users/fermigier/projects/flask/flask-coverage/examples/demo_app.py",
+    "statements": 18,
+    "missing": 4,
+    "covered": 14,
+    "percent": 77.78
+  },
+  {
+    "file": "/Users/fermigier/projects/flask/flask-coverage/src/flask_coverage/auth.py",
+    "statements": 40,
+    "missing": 36,
+    "covered": 4,
+    "percent": 10.0
+  },
+  {
+    "file": "/Users/fermigier/projects/flask/flask-coverage/src/flask_coverage/blueprint.py",
+    "statements": 100,
+    "missing": 48,
+    "covered": 52,
+    "percent": 52.0
+  },
+  {
+    "file": "/Users/fermigier/projects/flask/flask-coverage/src/flask_coverage/extension.py",
+    "statements": 334,
+    "missing": 228,
+    "covered": 106,
+    "percent": 31.74
+  }
+]
